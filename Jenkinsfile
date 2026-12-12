@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         // Lokalizacja JDK, używana w kolejnych krokach
-        JAVA_HOME = tool 'Java 21'
+        JAVA_HOME = tool 'Java'
     }
 
     stages {
