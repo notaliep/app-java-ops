@@ -21,7 +21,7 @@ pipeline {
             steps {
                 bat '''
                     if not exist build\\classes mkdir build\\classes
-                    "%JAVA_HOME%\\bin\\javac" -d build\\classes src\\Main.java
+                    "%JAVA_HOME%\\bin\\javac" -d build\\classes Main.java
                 '''
             }
         }
