@@ -3,7 +3,7 @@ pipeline {
 
     tools {
         // JDK skonfigurowane w Jenkinsie (Manage Jenkins -> Tools) pod nazwą "Java 21"
-        jdk 'Java 21'
+        jdk 'Java'
     }
 
     environment {
